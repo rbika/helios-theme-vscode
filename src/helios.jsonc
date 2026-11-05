@@ -1113,6 +1113,11 @@
       "scope": "invalid",
       "settings": { "foreground": "#DC322F" } // TODO
     },
+    {
+      "name": "Markup Lists",
+      "scope": "markup.list",
+      "settings": { "foreground": "#4E5F66" }
+    },
     // ----------
     {
       "name": "diff: header",
@@ -1138,11 +1143,6 @@
       "name": "Markup Quote",
       "scope": "markup.quote",
       "settings": { "foreground": "#946F00" }
-    },
-    {
-      "name": "Markup Lists",
-      "scope": "markup.list",
-      "settings": { "foreground": "#B58900" }
     },
     {
       "name": "Markup Styling",

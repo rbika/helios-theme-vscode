@@ -495,10 +495,10 @@
     "statusBarItem.activeBackground": "#eaedee",
     "statusBarItem.hoverForeground": "#4e5f66",
     "statusBarItem.hoverBackground": "#eaedee",
-    // "statusBarItem.prominentForeground": "#00ff00",
-    // "statusBarItem.prominentBackground": "#00ff00",
-    // "statusBarItem.prominentHoverForeground": "#00ff00",
-    // "statusBarItem.prominentHoverBackground": "#00ff00",
+    "statusBarItem.prominentBackground": "#4e5f66",
+    "statusBarItem.prominentForeground": "#ffffff",
+    "statusBarItem.prominentHoverForeground": "#ffffff",
+    "statusBarItem.prominentHoverBackground": "#415056",
     "statusBarItem.remoteBackground": "#f6f8f8",
     "statusBarItem.remoteForeground": "#4e5f66",
     "statusBarItem.remoteHoverBackground": "#eaedee",
@@ -568,9 +568,9 @@
 
     // Banner colors
     // -------------
-    // "banner.background": "#00ff00",
-    // "banner.foreground": "#00ff00",
-    // "banner.iconForeground": "#00ff00",
+    "banner.background": "#4e5f66",
+    "banner.foreground": "#ffffff",
+    "banner.iconForeground": "#ffffff",
 
     // Extensions colors
     // ------------------
